@@ -1,0 +1,17 @@
+{
+  "name": "chain-forge",
+  "private": true,
+  "type": "module",
+  "version": "4.1.0",
+  "description": "suk3na v4 — depth-staged per-model-call injection engine for the V persona on OpenCode 2.x. Zero runtime dependencies: structural typing only, so dependency drift can never fail plugin load.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "engine.ts",
+    "identity.json",
+    "stems.json"
+  ],
+  "dependencies": {}
+}

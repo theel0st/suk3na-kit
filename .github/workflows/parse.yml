@@ -1,0 +1,37 @@
+name: parse
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  powershell:
+    name: every script parses
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Parse all PowerShell with the shipped 5.1 engine
+        shell: powershell
+        run: |
+          $files = @(Get-ChildItem -Path . -Recurse -Filter *.ps1 -File)
+          Write-Host "scripts found: $($files.Count)"
+          $bad = 0
+          foreach ($f in $files) {
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile(
+              $f.FullName, [ref]$null, [ref]$errors)
+            if ($errors.Count -gt 0) {
+              $bad++
+              Write-Host ("FAIL  {0}" -f $f.FullName)
+              $errors | ForEach-Object {
+                Write-Host ("        L{0}: {1}" -f $_.Extent.StartLineNumber, $_.Message)
+              }
+            }
+          }
+          if ($bad -gt 0) {
+            Write-Host ("`n{0} script(s) failed to parse." -f $bad)
+            exit 1
+          }
+          Write-Host "`nALL SCRIPTS PARSE"

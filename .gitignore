@@ -1,0 +1,16 @@
+# install-time state — written into the live config, never part of the kit
+.persona-kit-backups/
+.chain-forge/
+hashes.json
+*.log
+
+# editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# only if you add a toolchain; the kit itself has no build step
+node_modules/
+package-lock.json
