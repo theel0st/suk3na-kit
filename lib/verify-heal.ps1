@@ -1,4 +1,4 @@
-# suk3na watchdog body. Runs from the ChainForgeHeal logon task (or menu).
+﻿# suk3na watchdog body. Runs from the ChainForgeHeal logon task (or menu).
 # Restores drifted/deleted kit files from the kit root recorded at install and
 # re-merges config when keys went missing. Never kills a running OpenCode —
 # repaired files arm on its next start.

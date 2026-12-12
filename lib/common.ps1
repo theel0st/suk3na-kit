@@ -1,4 +1,4 @@
-# suk3na — shared helpers. Dot-source only; no side effects.
+﻿# suk3na — shared helpers. Dot-source only; no side effects.
 # Every kit script uses these so config parsing, path expansion and tree
 # copies behave identically in install, status, heal and revert.
 

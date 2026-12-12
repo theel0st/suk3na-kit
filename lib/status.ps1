@@ -1,4 +1,4 @@
-# suk3na status — measures LIFE (hook fires), not just file existence.
+﻿# suk3na status — measures LIFE (hook fires), not just file existence.
 param([string]$OcHome = (Join-Path $env:USERPROFILE '.config\opencode'))
 
 . (Join-Path $PSScriptRoot 'common.ps1')

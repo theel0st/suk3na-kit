@@ -14,3 +14,10 @@ desktop.ini
 # only if you add a toolchain; the kit itself has no build step
 node_modules/
 package-lock.json
+
+# key material — must never enter the repo
+*.pub
+*.pem
+id_rsa*
+id_ed25519*
+personakitssh*

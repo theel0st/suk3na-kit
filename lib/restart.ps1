@@ -1,4 +1,4 @@
-# Restart OpenCode + smoke check: process alive, plugin file present.
+﻿# Restart OpenCode + smoke check: process alive, plugin file present.
 # Does NOT kill the process tree it was launched from (install run from inside
 # OpenCode). Announces every process it is about to stop, and gates the
 # multi-process case so a parallel session is not silently murdered.

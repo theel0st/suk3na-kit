@@ -1,4 +1,4 @@
-# suk3na revert — complete: restores backups, strips kit keys when no prior
+﻿# suk3na revert — complete: restores backups, strips kit keys when no prior
 # config existed, removes the watchdog task, stamps and kit-only files.
 param(
     [Parameter(Mandatory = $true)][string]$OcHome,
