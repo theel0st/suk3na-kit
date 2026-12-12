@@ -1,4 +1,4 @@
-# Re-apply kit payloads + re-merge config without forcing AGENTS.md.
+﻿# Re-apply kit payloads + re-merge config without forcing AGENTS.md.
 param(
     [Parameter(Mandatory = $true)][string]$KitRoot,
     [Parameter(Mandatory = $true)][string]$OcHome,

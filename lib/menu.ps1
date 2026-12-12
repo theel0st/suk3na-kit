@@ -1,4 +1,4 @@
-# suk3na — operator UI. Single-keypress control, gradient banner.
+﻿# suk3na — operator UI. Single-keypress control, gradient banner.
 param(
     [Parameter(Mandatory = $true)][string]$KitRoot
 )

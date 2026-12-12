@@ -1,4 +1,4 @@
-<#
+﻿<#
     verify-kit.ps1 — self-check for the merged suk3na kit.
 
     Run before install, after install, after revert. Exit 0 = all cells pass,

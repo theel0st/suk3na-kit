@@ -1,4 +1,4 @@
-# Merges forge\opencode.fragment.json into the live OpenCode config ADDITIVELY.
+﻿# Merges forge\opencode.fragment.json into the live OpenCode config ADDITIVELY.
 # - Adds missing kit keys; never overwrites an existing key.
 # - Appends missing kit instructions and the chain-forge plugin; never removes.
 # - Leaves the file untouched when every kit entry is already present.

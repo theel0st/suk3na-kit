@@ -1,4 +1,4 @@
-# suk3na — full install. Backup -> copy -> render SEAL -> hashes -> merge -> supersede -> restart.
+﻿# suk3na — full install. Backup -> copy -> render SEAL -> hashes -> merge -> supersede -> restart.
 param(
     [Parameter(Mandatory = $true)][string]$KitRoot,
     [Parameter(Mandatory = $true)][string]$OcHome,
